@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047252532839",
+    "project_id": "booking-lapangan-5489e",
+    "storage_bucket": "booking-lapangan-5489e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047252532839:android:485cb5f716ca552538dec2",
+        "android_client_info": {
+          "package_name": "com.example.bookinglapangan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJhppbmrrufyV2AOmNkE8dJKJ5HY8n_s4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
